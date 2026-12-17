@@ -26,7 +26,7 @@ Software engineer in Durban, South Africa. I build and ship production software 
       <img src="assets/sluicify.svg" alt="Sluicify logo" width="40">
     </td>
     <td>
-      <b><a href="https://keeganportfolio.vercel.app/#sluicify">Sluicify</a></b>: paste a URL and see what the page really loads: media, API calls, scripts, trackers and streams.<br>
+      <b><a href="https://keeganportfolio.vercel.app/projects/sluicify.html">Sluicify</a></b>: paste a URL and see what the page really loads: media, API calls, scripts, trackers and streams.<br>
       <sub>React + Node. Playwright drives Chromium in a sandboxed Docker container (seccomp profile, nftables outbound firewall, no open ports). Served through a Cloudflare Tunnel from Oracle Cloud. Sensitive data is redacted on the server. Accounts, saved scans and revocable share links run on SQLite. E2E tests run in CI.</sub>
     </td>
   </tr>
