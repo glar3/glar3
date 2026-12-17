@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny-ps" viewBox="0 0 512 512">
+  <title>Convena Agency</title>
+  <rect width="512" height="512" fill="#EEF0F2"/>
+  <g transform="translate(41 41) scale(2.15)">
+    <path d="M150.854 43.521 A76 76 0 0 0 24.038 97.6 L48.055 97.6 A52 52 0 0 1 134.795 61.356 Z" fill="#141414"/>
+    <path d="M24.038 102.4 A76 76 0 0 0 150.854 156.479 L134.795 138.644 A52 52 0 0 1 48.055 102.4 Z" fill="#EEC643"/>
+    <path d="M69 76h19l12 29 12-29h19l-22 48H91z" fill="#141414"/>
+  </g>
+</svg>
