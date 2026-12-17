@@ -26,7 +26,7 @@ Software engineer in Durban, South Africa. I build and ship production software 
       <img src="assets/sluicify.svg" alt="Sluicify logo" width="40">
     </td>
     <td>
-      <b><a href="https://keeganportfolio.vercel.app/projects/sluicify.html">Sluicify</a></b>: paste a URL and see what the page really loads: media, API calls, scripts, trackers and streams.<br>
+      <b><a href="https://keeganportfolio.vercel.app/projects/sluicify.html">Sluicify</a></b>: paste a URL and see what the page really loads: media, API calls, scripts, trackers and streams. <a href="https://keeganportfolio.vercel.app/projects/sluicify.html">Case study →</a><br>
       <sub>React + Node. Playwright drives Chromium in a sandboxed Docker container (seccomp profile, nftables outbound firewall, no open ports). Served through a Cloudflare Tunnel from Oracle Cloud. Sensitive data is redacted on the server. Accounts, saved scans and revocable share links run on SQLite. E2E tests run in CI.</sub>
     </td>
   </tr>
@@ -40,7 +40,7 @@ Software engineer in Durban, South Africa. I build and ship production software 
       <img src="assets/convena.svg" alt="Convena Agency logo" width="40">
     </td>
     <td>
-      <b><a href="https://convenaagency.com">Convena Agency</a></b>: my software studio. We build and redesign websites for businesses, usually with an online booking system built in.<br>
+      <b><a href="https://convenaagency.com">Convena Agency</a></b>: my software studio. We build and redesign websites for businesses, usually with an online booking system built in. <a href="https://keeganportfolio.vercel.app/projects/convena.html">Case study →</a><br>
       <sub>Next.js on Cloudflare Workers (OpenNext). Supabase Postgres connects through Cloudflare Hyperdrive. Idempotent bookings that can't double-book. Postgres-backed rate limiting with HMAC-pseudonymised visitor IPs. Worker secrets are scoped per Worker and rotated with a custom CLI. Google Calendar / Meet integration and transactional email via Resend. The admin app sits behind Cloudflare Access + Clerk and includes privacy export/erase tooling.</sub>
     </td>
   </tr>
@@ -48,7 +48,7 @@ Software engineer in Durban, South Africa. I build and ship production software 
 
 ### Highlights
 
-- 🏆 **[Capri Pizza Kitchen](https://capripizzakitchen.vercel.app)**: ordering, pool bookings and a retail site, built by a 4-person team. I did the backend: Postgres migrations, Supabase functions, row-level security, and migrations run in CI. It won **Best Solution, Best Design and Best Presentation** at the 2026 IIE Emeris WIL Expo.
+- 🏆 **[Capri Pizza Kitchen](https://capripizzakitchen.vercel.app)**: ordering, pool bookings and a retail site, built by a 4-person team. I did the backend: Postgres migrations, Supabase functions, row-level security, and migrations run in CI. It won **Best Solution, Best Design and Best Presentation** at the 2026 IIE Emeris WIL Expo. [Case study →](https://keeganportfolio.vercel.app/projects/capri.html)
 - 🎓 Bachelor of Computer and Information Sciences (Application Development), IIE Emeris: **91.6% aggregate with 23 distinctions**.
 
 ### Stack
